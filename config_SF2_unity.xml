@@ -27,8 +27,8 @@
         <item PlatformID="11" Name="Huawei" />
     </platform>
     <versions>
-        <item ID="8" PlatformID="2" Version="2.25.0" ReleaseDate="" />        
-        <item ID="12" PlatformID="11" Version="2.25.0" ReleaseDate="" />
+        <item ID="8" PlatformID="2" Version="2.26.0" ReleaseDate="" />        
+        <item ID="12" PlatformID="11" Version="2.26.0" ReleaseDate="" />
     </versions>
     <gamedata />
     <IconDojo>
