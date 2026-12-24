@@ -48,7 +48,7 @@
             <item PutUrl="https://shadowfight.nekkimobile.ru/put.php" GetUrl="https://shadowfight.nekkimobile.ru/get.php" PlatformID="3" />           
         </server>
         <verification Url="https://payservice.nekkimobile.ru" Timeout="15000" MaxRetry="2" Frequency="1" />
-        <raids configUrl="https://192.168.1.17:8080/raid_configs_all.zip" />
+        <raids configUrl="https://pacman879.github.io/mod/raid_configs_all.zip" />
         <ledger Url="https://ledger.nekkimobile.ru/" Timeout="5000" MaxRetry="2" />
         <notifications>            
             <item ResheduleNotificationEnabled="0" ResheduleNotificationDelay="0" PlatformID="2" />            
