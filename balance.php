@@ -1,6 +1,6 @@
 <?php
 $data = [
-    "192.168.1.17:9933" => 0
+    {"192.168.1.17:9933" => 0}
 ];
 
 header('Content-Type: application/json; charset=utf-8');
