@@ -27,8 +27,8 @@
         <item PlatformID="11" Name="Huawei" />
     </platform>
     <versions>
-        <item ID="8" PlatformID="2" Version="2.25.0" ReleaseDate="" />        
-        <item ID="12" PlatformID="11" Version="2.25.0" ReleaseDate="" />
+        <item ID="8" PlatformID="2" Version="2.26.0" ReleaseDate="" />        
+        <item ID="12" PlatformID="11" Version="2.26.0" ReleaseDate="" />
     </versions>
     <gamedata />
     <IconDojo>
@@ -57,18 +57,18 @@
     </settings>
     <packs>
         <!-- android, huawei 2.26.0 -->
-        <item Name="CLANS" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/clans_16-56-22_13_04_2023_569241605c11bbdb4c867af956b43e55_3919909004_android" MinVersion="2.25.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="70107636" Hash="2965EF6282AE63EB94F3263B1B45DD32"/>
-        <item Name="MODELS" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/models_17-10-27_28_03_2023_0691dce18b5fb4bdc22251bd5b29194c_3060790445_android" MinVersion="2.25.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="15431609" Hash="83746594FF19D6CCDEFC27C180C98E16"/>
-        <item Name="ZONE_2" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_2_19-45-54_27_02_2023_0a719aa6584dc5e9e049181662651551_2527936507_android" MinVersion="2.25.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="17593079" Hash="8B82C965165430F6E6AB3DFAA7354844"/>
-        <item Name="ZONE_3" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_3_17-45-37_27_07_2022_android" MinVersion="2.25.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="16386235" Hash="8EEB409937CE36E7952FF66E97B6F743"/>
-        <item Name="ZONE_4" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_4_17-45-37_27_07_2022_android" MinVersion="2.25.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="14198250" Hash="51141ADBB6809C44FEF4463723301D6A"/>
-        <item Name="ZONE_5" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_5_17-45-37_27_07_2022_android" MinVersion="2.25.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="15290843" Hash="C1DDD8880A79FC5EE19A922D607164BE"/>
-        <item Name="ZONE_6" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_6_17-45-37_27_07_2022_android" MinVersion="2.25.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="25609051" Hash="39F57891D1DBD8CA2F169896105EAD22"/>
-        <item Name="ZONE_7" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_7_12-32-11_27_03_2023_d591dc2dc835d00cb7da460f57c05559_2141240953_android" MinVersion="2.25.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="13133450" Hash="4CCFFE8A823B8F6D2D567E0B9D794AE8"/>
-        <item Name="ZONE_7_2" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_7_2_15-32-11_08_02_2023_android" MinVersion="2.25.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="3400262" Hash="3241608631DD65385E05BD21B728C2D9"/>
-        <item Name="ZONE_7_3" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_7_3_15-32-11_08_02_2023_android" MinVersion="2.25.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="14786986" Hash="7B400659EE44AFAF3FB71D05F45D61C4"/>
-        <item Name="ZONE_IM" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_im_11-42-51_19_10_2022_android" MinVersion="2.25.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="4484680" Hash="EEB67FF6A3B7C1EC00794B5886360C15"/>
-        <item Name="ZONE_RAID" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_raid_12-32-11_27_03_2023_57bdfd2f95ea4acea98866a6113cb45e_804979510_android" MinVersion="2.25.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="85884196" Hash="F67DD4A7507CCC877215534E3766E31E"/>
+        <item Name="CLANS" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/clans_16-56-22_13_04_2023_569241605c11bbdb4c867af956b43e55_3919909004_android" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="70107636" Hash="2965EF6282AE63EB94F3263B1B45DD32"/>
+        <item Name="MODELS" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/models_17-10-27_28_03_2023_0691dce18b5fb4bdc22251bd5b29194c_3060790445_android" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="15431609" Hash="83746594FF19D6CCDEFC27C180C98E16"/>
+        <item Name="ZONE_2" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_2_19-45-54_27_02_2023_0a719aa6584dc5e9e049181662651551_2527936507_android" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="17593079" Hash="8B82C965165430F6E6AB3DFAA7354844"/>
+        <item Name="ZONE_3" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_3_17-45-37_27_07_2022_android" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="16386235" Hash="8EEB409937CE36E7952FF66E97B6F743"/>
+        <item Name="ZONE_4" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_4_17-45-37_27_07_2022_android" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="14198250" Hash="51141ADBB6809C44FEF4463723301D6A"/>
+        <item Name="ZONE_5" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_5_17-45-37_27_07_2022_android" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="15290843" Hash="C1DDD8880A79FC5EE19A922D607164BE"/>
+        <item Name="ZONE_6" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_6_17-45-37_27_07_2022_android" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="25609051" Hash="39F57891D1DBD8CA2F169896105EAD22"/>
+        <item Name="ZONE_7" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_7_12-32-11_27_03_2023_d591dc2dc835d00cb7da460f57c05559_2141240953_android" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="13133450" Hash="4CCFFE8A823B8F6D2D567E0B9D794AE8"/>
+        <item Name="ZONE_7_2" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_7_2_15-32-11_08_02_2023_android" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="3400262" Hash="3241608631DD65385E05BD21B728C2D9"/>
+        <item Name="ZONE_7_3" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_7_3_15-32-11_08_02_2023_android" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="14786986" Hash="7B400659EE44AFAF3FB71D05F45D61C4"/>
+        <item Name="ZONE_IM" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_im_11-42-51_19_10_2022_android" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="0" Size="4484680" Hash="EEB67FF6A3B7C1EC00794B5886360C15"/>
+        <item Name="ZONE_RAID" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_raid_12-32-11_27_03_2023_57bdfd2f95ea4acea98866a6113cb45e_804979510_android" MinVersion="2.26.0" PlatformID="2,11" Attach="1" Active="0" Reload="1" Size="85884196" Hash="F67DD4A7507CCC877215534E3766E31E"/>
     </packs>
     <price>       
     </price>
